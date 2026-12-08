@@ -1,1 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loading…</title>
+<style>
+:root{
+  --bg:#eef3f6; --card:#ffffff; --ink:#14232e; --muted:#4b5f6d;
+  --brand:#17507a; --brand-dark:#0f3a5a; --cta:#f2b134; --cta-ink:#1b1400; --line:#cfdbe3;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0e1a22; --card:#16262f; --ink:#e8eff4; --muted:#a7b9c5; --brand:#7fb6e0; --brand-dark:#a9d0ee; --line:#2a3f4b;}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 Georgia,"Times New Roman",serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+.notice{background:var(--brand-dark);color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 18px;text-align:center}
+@media (prefers-color-scheme: dark){.notice{background:#1d3442;color:#e8eff4}}
+header.hero{padding:34px 0 8px}
+h1{font-size:clamp(28px,7vw,40px);line-height:1.18;margin:0 0 14px}
+h2{font-size:clamp(23px,5.5vw,28px);line-height:1.25;margin:0 0 12px;color:var(--brand)}
+.sub{color:var(--muted);font-size:20px;margin:0 0 20px}
+.hero img{width:100%;max-width:420px;height:auto;display:block;margin:18px auto;border-radius:6px}
+.btn{display:block;text-align:center;background:var(--cta);color:var(--cta-ink);font:700 20px/1.2 system-ui,sans-serif;padding:18px 20px;border-radius:10px;text-decoration:none;margin:20px 0}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.btn:hover{filter:brightness(.95)}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 20px;margin:18px 0}
+ul.points{padding-left:22px;margin:0}
+ul.points li{margin:0 0 10px}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:first-of-type{border-top:0}
+summary{font:600 18px/1.4 system-ui,sans-serif;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+.small{font:14px/1.55 system-ui,sans-serif;color:var(--muted)}
+footer{padding:10px 0 40px}
+footer a{color:var(--brand)}
+</style>
+</head>
+<body>
 
+<!--
+HOW TO REUSE THIS PAGE FOR A NEW OFFER
+1. Copy this file into a new folder, e.g. /next-offer/index.html
+2. Edit ONLY the CONFIG block below.
+3. Replace AFFILIATE_LINK with your hoplink (add tid=githubpages).
+4. Set PAGE_URL to the final public address of the page.
+-->
+
+<script>
+const CONFIG = {
+  PAGE_URL: "https://comparisonlist-ai.github.io/special-tips/",
+  AFFILIATE_LINK: "PASTE_YOUR_CLICKBANK_HOPLINK_HERE",
+  PRODUCT_NAME: "Osteoporosis - The Bone Density Solution",
+  CREATOR: "Blue Heron Health News",
+  IMAGE_URL: "",
+  IMAGE_ALT: "Cover of Osteoporosis - The Bone Density Solution",
+  UPDATED: "December 2026",
+  META_DESCRIPTION: "A plain-language look at Osteoporosis - The Bone Density Solution: what the guide covers, who it is for, pricing and refund details, and common questions.",
+  HEADLINE: "Looking for a natural approach to bone health? Read this before you decide.",
+  SUBHEAD: "A plain overview of the Bone Density Solution guide: what it covers, who it may suit, and what to check first.",
+  BUTTON_TEXT: "See the official page",
+  INTRO: "Bone health becomes a bigger concern with age, especially for women after menopause. This guide from Blue Heron Health News presents a food, movement and lifestyle approach to supporting bone strength. Below is a short overview so you can decide if it is worth a closer look.",
+  POINTS_TITLE: "What the guide is about",
+  POINTS: [
+    "A step-by-step, non-drug approach to supporting bone health",
+    "Everyday food and nutrition suggestions",
+    "Gentle movement and lifestyle habits",
+    "Written for a general reader, no medical background needed"
+  ],
+  FIT_TITLE: "Who it may be for",
+  FIT: "Adults who want to learn more about supporting their bones through daily habits, alongside their doctor's advice. It is not a replacement for medical care.",
+  PRICE_TITLE: "Price and refund",
+  PRICE: "Check the official page for the current price and the refund policy before you buy. Terms can change, so rely on the seller's page for the latest details.",
+  FAQ: [
+    ["Is this a medical treatment?", "No. It is an educational guide. Talk to your doctor before changing your diet, exercise or medication."],
+    ["Will it work for me?", "Results differ from person to person and are not guaranteed."],
+    ["How do I get it?", "Use the button on this page to go to the official seller. The product is delivered by the seller, not by this website."],
+    ["Is there a refund?", "The seller states its own refund terms on the official page. Read them before you order."]
+  ],
+  DISCLOSURE: "Disclosure: This page contains an affiliate link. If you buy through it, I may earn a commission at no extra cost to you.",
+  DISCLAIMER: "This page is for information only and is not medical advice. It does not diagnose, treat, cure or prevent any disease. Individual results vary. Always consult a qualified healthcare professional before making health decisions. This site is not affiliated with the product's creator."
+};
+</script>
+
+<div class="notice" id="notice"></div>
+
+<main class="wrap">
+  <header class="hero">
+    <h1 id="h1"></h1>
+    <p class="sub" id="sub"></p>
+    <img id="img" alt="" hidden>
+    <a class="btn" id="cta1" rel="sponsored nofollow noopener" target="_blank"></a>
+  </header>
+
+  <section>
+    <h2>About this guide</h2>
+    <p id="intro"></p>
+  </section>
+
+  <section>
+    <h2 id="pointsTitle"></h2>
+    <ul class="points" id="points"></ul>
+  </section>
+
+  <section>
+    <h2 id="fitTitle"></h2>
+    <p id="fit"></p>
+  </section>
+
+  <section>
+    <h2 id="priceTitle"></h2>
+    <p id="price"></p>
+    <a class="btn" id="cta2" rel="sponsored nofollow noopener" target="_blank"></a>
+  </section>
+
+  <section>
+    <h2>Common questions</h2>
+    <div id="faq"></div>
+  </section>
+
+  <footer>
+    <p class="small" id="disc"></p>
+    <p class="small" id="disclaimer"></p>
+    <p class="small" id="updated"></p>
+  </footer>
+</main>
+
+<noscript><p class="wrap">Please turn on JavaScript to view this page.</p></noscript>
+
+<script>
+(function(){
+  var C = CONFIG;
+  var $ = function(id){ return document.getElementById(id); };
+  var set = function(id, t){ $(id).textContent = t; };
+
+  document.title = C.PRODUCT_NAME + " Overview (" + C.UPDATED + ")";
+
+  function head(tag, attrs){
+    var el = document.createElement(tag);
+    for (var k in attrs) el.setAttribute(k, attrs[k]);
+    document.head.appendChild(el);
+  }
+  head("meta", {name:"description", content:C.META_DESCRIPTION});
+  head("link", {rel:"canonical", href:C.PAGE_URL});
+  head("meta", {property:"og:title", content:document.title});
+  head("meta", {property:"og:description", content:C.META_DESCRIPTION});
+  head("meta", {property:"og:type", content:"website"});
+  head("meta", {property:"og:url", content:C.PAGE_URL});
+  if (C.IMAGE_URL) head("meta", {property:"og:image", content:C.IMAGE_URL});
+
+  set("notice", C.DISCLOSURE);
+  set("h1", C.HEADLINE);
+  set("sub", C.SUBHEAD);
+  set("intro", C.INTRO);
+  set("pointsTitle", C.POINTS_TITLE);
+  set("fitTitle", C.FIT_TITLE);
+  set("fit", C.FIT);
+  set("priceTitle", C.PRICE_TITLE);
+  set("price", C.PRICE);
+  set("disc", C.DISCLOSURE);
+  set("disclaimer", C.DISCLAIMER);
+  set("updated", "Last updated: " + C.UPDATED);
+
+  ["cta1","cta2"].forEach(function(id){
+    var a = $(id);
+    a.textContent = C.BUTTON_TEXT;
+    a.href = C.AFFILIATE_LINK;
+  });
+
+  if (C.IMAGE_URL){
+    var img = $("img");
+    img.src = C.IMAGE_URL;
+    img.alt = C.IMAGE_ALT;
+    img.hidden = false;
+  }
+
+  C.POINTS.forEach(function(p){
+    var li = document.createElement("li");
+    li.textContent = p;
+    $("points").appendChild(li);
+  });
+
+  C.FAQ.forEach(function(qa){
+    var d = document.createElement("details");
+    var s = document.createElement("summary");
+    var p = document.createElement("p");
+    s.textContent = qa[0];
+    p.textContent = qa[1];
+    d.appendChild(s);
+    d.appendChild(p);
+    $("faq").appendChild(d);
+  });
+
+  var faqLd = {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity": C.FAQ.map(function(qa){
+      return {"@type":"Question","name":qa[0],"acceptedAnswer":{"@type":"Answer","text":qa[1]}};
+    })
+  };
+  var ld = document.createElement("script");
+  ld.type = "application/ld+json";
+  ld.textContent = JSON.stringify(faqLd);
+  document.head.appendChild(ld);
+})();
+</script>
+</body>
+      </html>
